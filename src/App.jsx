@@ -11,6 +11,15 @@ import './App.css';
 
 const skillGroups = [
   {
+    title: 'Microsoft & Cloud Admin Tools',
+    skills: [
+      'Microsoft Entra Admin Center', 'Conditional Access', 'Microsoft 365 Admin Center',
+      'Exchange Online', 'Microsoft Teams', 'SharePoint Online', 'OneDrive',
+      'Microsoft Intune Admin Center', 'Windows Autopilot', 'Active Directory Users and Computers',
+      'Group Policy Management Console', 'PowerShell', 'AWS IAM',
+    ],
+  },
+  {
     title: 'Identity & Security',
     skills: [
       'Active Directory', 'Microsoft Entra ID', 'RBAC', 'Duo MFA', 'Imprivata SSO', 'Tanium',
