@@ -14,7 +14,7 @@ const skillGroups = [
     title: 'Identity & Security',
     skills: [
       'Active Directory', 'Entra ID', 'RBAC', 'Duo MFA', 'Imprivata SSO', 'Tanium',
-      'Intune', 'Network Access Control', 'Wazuh SIEM', 'HIPAA', 'HITRUST CSF',
+      'Intune', 'IAM', 'Group Policy', 'Microsoft 365 Administration', 'Microsoft Cloud Management', 'Network Access Control', 'Wazuh SIEM', 'HIPAA', 'HITRUST CSF',
     ],
   },
   {
@@ -67,6 +67,7 @@ const experience = [
     bullets: [
       'Executed Active Directory consolidation during a merger and acquisition, migrating user accounts and enterprise apps across domains under HIPAA.',
       'Provisioned and deprovisioned clinical staff in Active Directory and Entra ID using RBAC and least privilege, with MFA enrollment and Imprivata SSO support.',
+      'Managed users, groups and policy updates across Active Directory, Entra ID, Microsoft 365 and Intune.',
       'Applied HITRUST CSF standards in access reviews and supported biomedical network segmentation and Network Access Control.',
       'Imaged and deployed workstations with Tanium and enforced compliance through Intune in a 9,000+ device health system.',
       'Supported the ServiceNow to Freshservice migration with no disruption to service.',
