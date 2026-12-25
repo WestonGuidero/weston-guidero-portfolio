@@ -41,56 +41,79 @@ const skillGroups = [
 
 const experience = [
   {
-    role: 'Active Directory / Systems Administrator (Contract)',
-    company: 'CHOC (Children\'s Hospital of Orange County)',
-    location: 'Orange, CA',
-    dates: 'Jul 2026 – Present',
-    bullets: [
-      'Manage Active Directory user and group accounts — provisioning, deprovisioning, and password resets for hospital staff.',
-      'Administer organizational unit structure and Group Policy Objects (GPOs) to enforce security and configuration standards across the domain.',
-      'Image and deploy workstations, joining devices to the domain and configuring endpoint settings per hospital IT policy.',
-      'Provide Tier 1/2 helpdesk support for hospital staff, resolving access, permissions, and account-related tickets tied to Active Directory.',
-    ],
-  },
-  {
-    role: 'IT Consultant & Network Administrator',
+    role: 'Owner and Lead Technician',
     company: 'West Coast Systems LLC',
     location: 'Redondo Beach, CA',
-    dates: 'Oct 2025 – Jun 2026',
+    dates: 'Dec 2025 – Present',
     bullets: [
-      'Served as on-site IT consultant for small-business clients, administering Windows Server environments, Active Directory user/group policies, and network shares alongside Microsoft 365 account provisioning.',
-      'Designed, deployed, and administered enterprise-grade network infrastructure (Ubiquiti UniFi switching, access points, VLAN segmentation) supporting client business operations.',
-      'Managed server rack builds and structured cabling for client sites, including hardware replacement, patch panel terminations, and troubleshooting of network connectivity issues.',
-      'Produced as-built documentation, network diagrams, and system runbooks to support ongoing client IT operations.',
+      'Run an independent IT and low voltage company: client intake, site walkthroughs, proposals, scheduling, invoicing and support.',
+      'Solo-installed 21 PoE IP cameras and a 32-channel NVR for a commercial client, including all conduit and Cat6 runs.',
+      'Assigned static IPs, built a loop-free Ubiquiti PoE switch topology and set up Meraki wireless access points.',
+      'Provide remote support and return visits, tracking issues in a self-built ticketing system on a Linux server.',
     ],
   },
   {
-    role: 'IT/AV & Smart Home Integration Technician',
-    company: 'Namu Low Voltage / Signals Audio Video / RHI Integration',
-    location: 'Southern California',
-    dates: 'Jan 2024 – Sep 2025',
+    role: 'IT Specialist (Contract)',
+    company: 'Rady Children\'s Health (CHOC) – TEKsystems',
+    location: 'Orange County, CA',
+    dates: 'Jul 2026 – Dec 2026',
     bullets: [
-      'Installed and commissioned AV and smart-home systems across 50+ residential properties.',
-      'Ran and terminated Cat5e/Cat6 in new construction and retrofits (attic, crawl space, finished walls) with clean dress and labeling.',
-      'Mounted and cabled Ubiquiti access points, IP/PoE cameras, and NVR systems; configured SonicWall routers and client networks.',
-      'Troubleshot wiring with cable testers and tone generators.',
+      'Deploy, remediate and troubleshoot clinical and admin workstations onsite and remotely via Tanium in a 9,000+ endpoint environment.',
+      'Diagnose network and peripheral issues on biomedical equipment and PACS imaging stations; support network segmentation and access control.',
+      'Resolve L1/L2 incidents through a zero-disruption ServiceNow to Freshservice migration.',
+      'Provision role-based access, Duo MFA and Active Directory accounts during a health system merger, following HIPAA and HITRUST CSF standards.',
     ],
   },
   {
-    role: 'IT & AV Technical Support Specialist',
-    company: 'AVS Solutions / Encore Global',
-    location: 'Southern California',
-    dates: 'Mar 2022 – Dec 2024',
+    role: 'Low Voltage and AV/IT Technician (Contract)',
+    company: 'RHI Integration and Other Integrators',
+    location: 'Hermosa Beach, CA',
+    dates: 'Aug 2025 – Jun 2026',
     bullets: [
-      'Managed network and A/V infrastructure across 10+ concurrent conference rooms, maintaining 99.9% uptime for C-level and keynote presentations.',
-      'Provided Tier 1/2 support for 100+ users per event across Windows and macOS, with 95%+ first-contact resolution.',
-      'Triaged time-critical failures and built an internal knowledge base of recurring issues to cut mean time to resolution.',
-      'Hardened Windows/macOS endpoints and enforced least-privilege access to presentation systems and executive content.',
+      'Deployed and programmed AV-over-IP and control systems in multimillion-dollar properties.',
+      'Configured routing, VPNs, firewall integrations and Ubiquiti networks with VLAN segmentation.',
+      'Set up and ran remote monitoring across client networks.',
+    ],
+  },
+  {
+    role: 'Software Engineer (Freelance)',
+    company: 'National Family Services / NAFS Benefits and Other Clients',
+    location: 'Remote',
+    dates: 'Jun 2023 – Jun 2026',
+    bullets: [
+      'Rebuilt a failed payment processing system within 72 hours as sole developer, preventing $50K+ in monthly revenue loss.',
+      'Developed responsive websites for 5+ architecture and retail clients, raising client lead generation by 40%.',
+    ],
+  },
+  {
+    role: 'Smart Home Technician',
+    company: 'Signals Audio Video',
+    location: 'El Segundo, CA',
+    dates: 'Mar 2025 – Aug 2025',
+    bullets: [
+      'Deployed AV-over-IP and Crestron automation, 2N access control and multi-zone Sonos audio in $3M to $100M homes.',
+      'Managed the Domotz monitoring platform across 50+ client networks.',
+    ],
+  },
+  {
+    role: 'Audio Visual Technician',
+    company: 'Encore, Audio Visual Solutions, SD Showdown and Others',
+    location: 'Southern California',
+    dates: 'Mar 2023 – Nov 2025',
+    bullets: [
+      'Deployed Windows and macOS endpoints across 10+ concurrent meeting rooms, sustaining 99.9% uptime for enterprise events.',
+      'Ran and troubleshot audio, video, lighting and conferencing systems live for executive presenters.',
     ],
   },
 ];
 
 const certifications = [
+  {
+    icon: '🛡️',
+    name: 'ISC2 Certified in Cybersecurity (CC)',
+    meta: 'ISC2',
+    dates: '',
+  },
   {
     icon: '🔒',
     name: 'CompTIA Security+ CE',
@@ -172,7 +195,7 @@ const projects = [
     spotlight: true,
     preview: { type: 'image', src: techwesPreview, alt: 'TechWes Store homepage preview' },
     description:
-      "TechWes Store offers professional console modding and repair services — micro-soldering, firmware flashing, LCD replacements — building on repair work I started doing at age 15. I built the full-stack e-commerce site on Next.js and deployed it through Vercel's GitHub-connected CI/CD pipeline, integrating Stripe's token-authenticated payment API for checkout and subscriptions, Supabase for the backend database, and the Resend API for automated order and marketing emails.",
+      "TechWes Store offers professional console modding and repair services — micro-soldering, firmware flashing, LCD replacements — building on repair work I started doing at age 15. I built the full-stack e-commerce site on Next.js and deployed it through Vercel's GitHub-connected CI/CD pipeline, integrating Stripe's token-authenticated payment API for checkout, Supabase for the backend database, and the Resend API for automated order and marketing emails.",
     tags: ['Next.js', 'Stripe', 'Supabase', 'Resend'],
     link: { href: 'https://techwes.store/', label: 'View Project' },
   },
@@ -259,8 +282,8 @@ function App() {
                 </h1>
                 <p className="hero-subtitle">
                   I'm an IT, systems administration, and cybersecurity
-                  professional with a software engineering background — 4+ years
-                  running and securing enterprise networks, now pursuing a
+                  professional with 3+ years of software engineering behind me —
+                  currently running West Coast Systems and pursuing a
                   Master's in Cybersecurity at Western
                   Governors University. I've also built scalable systems and
                   web applications, leaning increasingly into DevOps: CI/CD
@@ -407,7 +430,7 @@ function App() {
           <h2 className="section-heading">Credentials</h2>
           <div className="row g-3 mb-4">
             {certifications.map((cert) => (
-              <div className="col-md-4" key={cert.name}>
+              <div className="col-md-6 col-lg-3" key={cert.name}>
                 <div className="surface-card cert-card">
                   <div className="cert-icon">{cert.icon}</div>
                   <div className="cert-name">{cert.name}</div>
