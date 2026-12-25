@@ -13,8 +13,8 @@ const skillGroups = [
   {
     title: 'Identity & Security',
     skills: [
-      'Active Directory', 'Entra ID', 'RBAC', 'Duo MFA', 'Imprivata SSO', 'Tanium',
-      'Intune', 'IAM', 'Group Policy', 'Microsoft 365 Administration', 'Microsoft Cloud Management', 'Network Access Control', 'Wazuh SIEM', 'HIPAA', 'HITRUST CSF',
+      'Active Directory', 'Microsoft Entra ID', 'RBAC', 'Duo MFA', 'Imprivata SSO', 'Tanium',
+      'Microsoft Intune', 'IAM', 'Group Policy', 'Microsoft 365 Administration', 'Microsoft Cloud Management', 'Network Access Control', 'Wazuh SIEM', 'HIPAA', 'HITRUST CSF',
     ],
   },
   {
@@ -66,10 +66,10 @@ const experience = [
     dates: 'Jul 2026 – Dec 2026',
     bullets: [
       'Executed Active Directory consolidation during a merger and acquisition, migrating user accounts and enterprise apps across domains under HIPAA.',
-      'Provisioned and deprovisioned clinical staff in Active Directory and Entra ID using RBAC and least privilege, with MFA enrollment and Imprivata SSO support.',
-      'Managed users, groups and policy updates across Active Directory, Entra ID, Microsoft 365 and Intune.',
+      'Ran identity lifecycle provisioning and deprovisioning for clinical staff in Active Directory and Microsoft Entra ID using RBAC and least privilege, with MFA enrollment and Imprivata SSO support.',
+      'Managed users, groups and policy updates across Active Directory, Microsoft Entra ID, Microsoft 365 and Microsoft Intune.',
       'Applied HITRUST CSF standards in access reviews and supported biomedical network segmentation and Network Access Control.',
-      'Imaged and deployed workstations with Tanium and enforced compliance through Intune in a 9,000+ device health system.',
+      'Imaged and deployed workstations with Tanium and enforced compliance through Microsoft Intune in a 9,000+ device health system.',
       'Supported the ServiceNow to Freshservice migration with no disruption to service.',
     ],
   },
@@ -302,10 +302,12 @@ function App() {
                   Hi, I'm <span className="accent-text">Weston Guidero</span>
                 </h1>
                 <p className="hero-subtitle">
-                  Active Directory, endpoint security and network access control,
-                  backed by 4+ years of hands-on experience across enterprise
-                  systems and a software engineering foundation. Completing an
-                  M.S. in Cybersecurity and Information Assurance at WGU.
+                  Identity and access management across Microsoft Entra ID,
+                  Active Directory and Microsoft 365, with endpoint security
+                  through Microsoft Intune and Tanium. 4+ years of hands-on
+                  experience, a software engineering foundation and AWS Certified
+                  Cloud Practitioner. Completing an M.S. in Cybersecurity and
+                  Information Assurance at WGU.
                 </p>
                 <div className="hero-actions">
                   <a href="#projects" className="btn-gradient">View My Work</a>
