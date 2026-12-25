@@ -11,6 +11,13 @@ import './App.css';
 
 const skillGroups = [
   {
+    title: 'Identity & Security',
+    skills: [
+      'Active Directory', 'Entra ID', 'RBAC', 'Duo MFA', 'Imprivata SSO', 'Tanium',
+      'Intune', 'Network Access Control', 'Wazuh SIEM', 'HIPAA', 'HITRUST CSF',
+    ],
+  },
+  {
     title: 'IT & Networking',
     skills: [
       'Enterprise Networking', 'Network Infrastructure', 'AV/IT Systems Integration',
@@ -53,56 +60,69 @@ const experience = [
     ],
   },
   {
-    role: 'IT Specialist (Contract)',
-    company: 'Rady Children\'s Health (CHOC) – TEKsystems',
+    role: 'IT Support & Identity and Access Management (IAM) Specialist',
+    company: 'CHOC Children\'s (Contract)',
     location: 'Orange County, CA',
     dates: 'Jul 2026 – Dec 2026',
     bullets: [
-      'Deploy, remediate and troubleshoot clinical and admin workstations onsite and remotely via Tanium in a 9,000+ endpoint environment.',
-      'Diagnose network and peripheral issues on biomedical equipment and PACS imaging stations; support network segmentation and access control.',
-      'Resolve L1/L2 incidents through a zero-disruption ServiceNow to Freshservice migration.',
-      'Provision role-based access, Duo MFA and Active Directory accounts during a health system merger, following HIPAA and HITRUST CSF standards.',
+      'Executed Active Directory consolidation during a merger and acquisition, migrating user accounts and enterprise apps across domains under HIPAA.',
+      'Provisioned and deprovisioned clinical staff in Active Directory and Entra ID using RBAC and least privilege, with MFA enrollment and Imprivata SSO support.',
+      'Applied HITRUST CSF standards in access reviews and supported biomedical network segmentation and Network Access Control.',
+      'Imaged and deployed workstations with Tanium and enforced compliance through Intune in a 9,000+ device health system.',
+      'Supported the ServiceNow to Freshservice migration with no disruption to service.',
     ],
   },
   {
-    role: 'Low Voltage and AV/IT Technician (Contract)',
-    company: 'RHI Integration and Other Integrators',
+    role: 'Network Systems Integrator',
+    company: 'RHI Integration & Other Contractors (Contract)',
     location: 'Hermosa Beach, CA',
     dates: 'Aug 2025 – Jun 2026',
     bullets: [
-      'Deployed and programmed AV-over-IP and control systems in multimillion-dollar properties.',
-      'Configured routing, VPNs, firewall integrations and Ubiquiti networks with VLAN segmentation.',
-      'Set up and ran remote monitoring across client networks.',
+      'Configured and secured client networks, including routing, firewalls and site-to-site and remote VPNs.',
+      'Segmented cameras, AV-over-IP and smart-home devices onto isolated VLANs to reduce attack surface.',
+      'Deployed IP camera/NVR systems with hardened configurations and built AV-over-IP networks with IGMP and QoS tuning.',
     ],
   },
   {
-    role: 'Software Engineer (Freelance)',
-    company: 'National Family Services / NAFS Benefits and Other Clients',
+    role: 'Web & Payment Systems Developer',
+    company: 'National Family Services & NAFS Benefits (Freelance)',
     location: 'Remote',
     dates: 'Jun 2023 – Jun 2026',
     bullets: [
-      'Rebuilt a failed payment processing system within 72 hours as sole developer, preventing $50K+ in monthly revenue loss.',
-      'Developed responsive websites for 5+ architecture and retail clients, raising client lead generation by 40%.',
+      'Restored a failed payment processing integration within 72 hours as sole developer, preventing $50K+/month in lost revenue.',
+      'Fixed an expired SSL/TLS certificate interrupting secure transactions; the site went on to a record $587K revenue period.',
+      'Built SiteGround staging environments that cut testing time by 60%, and hosted WordPress sites for 5+ small-business clients.',
     ],
   },
   {
-    role: 'Smart Home Technician',
-    company: 'Signals Audio Video',
+    role: 'Network IT & AV Field Technician',
+    company: 'Signals Audio Video, Inc.',
     location: 'El Segundo, CA',
     dates: 'Mar 2025 – Aug 2025',
     bullets: [
-      'Deployed AV-over-IP and Crestron automation, 2N access control and multi-zone Sonos audio in $3M to $100M homes.',
-      'Managed the Domotz monitoring platform across 50+ client networks.',
+      'Monitored and managed 50+ client networks through Domotz, catching issues early and reducing on-site service calls.',
+      'Configured SonicWall firewalls, routing and VPNs, and integrated 2N access control panels.',
+      'Deployed AV-over-IP and programmed Crestron and Sonos in $3M–$100M residential properties.',
+    ],
+  },
+  {
+    role: 'Audio Visual Technician, Live Events',
+    company: 'Audio Visual Solutions, SD Showdown & Various Contractors (Freelance)',
+    location: 'Los Angeles County, CA',
+    dates: 'Nov 2023 – Mar 2025',
+    bullets: [
+      'Managed live corporate events end to end, from load-in and setup through show operation and strike.',
+      'Provided discreet on-site technical support to CEOs, executives and VIP speakers during live sessions.',
     ],
   },
   {
     role: 'Audio Visual Technician',
-    company: 'Encore, Audio Visual Solutions, SD Showdown and Others',
-    location: 'Southern California',
-    dates: 'Mar 2023 – Nov 2025',
+    company: 'Encore',
+    location: 'Manhattan Beach, CA',
+    dates: 'Mar 2023 – Mar 2024',
     bullets: [
-      'Deployed Windows and macOS endpoints across 10+ concurrent meeting rooms, sustaining 99.9% uptime for enterprise events.',
-      'Ran and troubleshot audio, video, lighting and conferencing systems live for executive presenters.',
+      'Set up, operated and struck audio, video, lighting and projection systems for daily client events.',
+      'Served as on-site point of contact for meeting planners and presenters.',
     ],
   },
 ];
@@ -276,29 +296,22 @@ function App() {
           <div className="row align-items-center g-4">
             <div className="col-lg-8">
               <div className="hero-content">
-                <span className="eyebrow">Software Developer &middot; IT &amp; Network Systems</span>
+                <span className="eyebrow">Cybersecurity &amp; IAM Analyst</span>
                 <h1 className="hero-title">
                   Hi, I'm <span className="accent-text">Weston Guidero</span>
                 </h1>
                 <p className="hero-subtitle">
-                  I'm an IT, systems administration, and cybersecurity
-                  professional with 3+ years of software engineering behind me —
-                  currently running West Coast Systems and pursuing a
-                  Master's in Cybersecurity at Western
-                  Governors University. I've also built scalable systems and
-                  web applications, leaning increasingly into DevOps: CI/CD
-                  pipelines, cloud infrastructure, and automated deployments.
-                  That technical drive traces back to a B.A. in Music Production
-                  and Contemporary Writing from Berklee College of Music, and a
-                  lifelong passion for guitar and audio engineering that still
-                  shapes how I approach building and securing systems.
+                  Active Directory, endpoint security and network access control,
+                  backed by 4+ years of hands-on experience across enterprise
+                  systems and a software engineering foundation. Completing an
+                  M.S. in Cybersecurity and Information Assurance at WGU.
                 </p>
                 <div className="hero-actions">
                   <a href="#projects" className="btn-gradient">View My Work</a>
                   <button onClick={openModal} className="btn-outline">Get In Touch</button>
                 </div>
                 <div className="hero-stack">
-                  {['React', 'Node.js', 'Networking', 'Linux', 'Cybersecurity'].map((s) => (
+                  {['Active Directory', 'IAM', 'Endpoint Security', 'Networking', 'Cybersecurity'].map((s) => (
                     <span key={s} className="chip">{s}</span>
                   ))}
                 </div>
@@ -407,13 +420,16 @@ function App() {
           <div className="row align-items-center g-4">
             <div className="col-md-8 about-text">
               <p>
-                My background spans both sides of the stack most people keep separate: I run my own IT services company focused on enterprise networking and systems administration, and I build full-stack web applications and payment systems on top of React, Node.js, Python, and PHP.
+                Cybersecurity and Identity Access Management professional with 4+ years of hands on experience across enterprise systems administration, Active Directory migrations, endpoint security, and network infrastructure. Currently supporting enterprise clinical operations in a regulated healthcare environment, leading cross domain Active Directory consolidations, Role Based Access Control governance, Imprivata SSO and Duo MFA administration, Tanium endpoint remediation, and biomedical network segmentation under strict HIPAA and HITRUST CSF standards.
               </p>
               <p>
-                I have a proven track record of delivering critical fixes under pressure and creating custom solutions for diverse clients, and I'm currently pursuing a Master's in Cybersecurity at Western Governors University to formalize that hands-on IT and networking experience.
+                CompTIA Security+ and AWS Cloud Practitioner certified, completing an M.S. in Cybersecurity and Information Assurance at WGU. Outside of work, I run an extensive self hosted homelab built on Proxmox, Unraid, Docker, VLAN segmented UniFi networking, and a Wazuh SIEM to continuously practice threat detection, identity security, and infrastructure hardening.
               </p>
               <p>
-                I also hold a B.A. in Music Production and Contemporary Writing from Berklee College of Music, and I'm still an active guitarist and audio engineer outside of work — a background that brings a different kind of creative problem-solving to how I build and secure systems.
+                Backed by a strong software engineering foundation with 4+ years building full stack web and mobile applications, including React, Node, Python, and PHP systems, plus a payment gateway recovery and SSL remediation that restored $580K in client revenue. I also solo built AudioFork, a desktop application providing Git style version control and differential session parsing for digital audio workstations like Ableton Live.
+              </p>
+              <p>
+                Rounded out by 5+ years of professional audio engineering and live AV production experience across film, television, and enterprise environments, bringing calm under pressure communication and deep systems troubleshooting fluency from the physical network layer up to application code.
               </p>
             </div>
             <div className="col-md-4 d-flex justify-content-center">
